@@ -1,0 +1,374 @@
+2025-06-01 14:20:25,897 INFO  [org.jboss.modules] (main) JBoss Modules version 2.1.6.Final
+2025-06-01 14:20:28,985 INFO  [org.jboss.msc] (main) JBoss MSC version 1.5.5.Final
+2025-06-01 14:20:29,016 INFO  [org.jboss.threads] (main) JBoss Threads version 2.4.0.Final
+2025-06-01 14:20:29,902 INFO  [org.jboss.as] (MSC service thread 1-3) WFLYSRV0049: WildFly 36.0.0.Final (WildFly Core 28.0.0.Final) starting
+2025-06-01 14:20:29,907 DEBUG [org.jboss.as.config] (MSC service thread 1-3) Configured system properties:
+	file.encoding = Cp1252
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\jboss-modules.jar
+	java.class.version = 61.0
+	java.home = C:\Program Files\Java\jdk-17
+	java.io.tmpdir = C:\Users\pc\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-17\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-24\bin;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Users\pc\AppData\Local\Programs\Python\Python313\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\nodejs\;C:\Program Files\nodejs;C:\Users\pc\Downloads\apache-maven-3.9.9\bin;C:\Program Files\Terraform;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\Kubernetes\Minikube;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\pc\AppData\Local\Programs\Python\Python313\;C:\Users\pc\AppData\Local\Microsoft\WindowsApps;C:\Users\pc\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.5\bin;;C:\Users\pc\AppData\Roaming\npm;C:\Users\pc\AppData\Roaming\Composer\vendor\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\Users\pc\AppData\Local\Microsoft\WinGet\Packages\Kubernetes.kubectl_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Kubernetes\Minikube\;;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = Java(TM) SE Runtime Environment
+	java.runtime.version = 17.0.12+8-LTS-286
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 17
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Oracle Corporation
+	java.vendor.url = https://java.oracle.com/
+	java.vendor.url.bug = https://bugreport.java.com/bugreport/
+	java.version = 17.0.12
+	java.version.date = 2024-07-16
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = Java HotSpot(TM) 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 17
+	java.vm.vendor = Oracle Corporation
+	java.vm.version = 17.0.12+8-LTS-286
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final
+	jboss.host.name = desktop-7tf76c6
+	jboss.modules.system.pkgs = org.jboss.byteman
+	jboss.node.name = desktop-7tf76c6
+	jboss.qualified.host.name = desktop-7tf76c6
+	jboss.server.base.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone
+	jboss.server.config.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration
+	jboss.server.data.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\data
+	jboss.server.log.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log
+	jboss.server.name = desktop-7tf76c6
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\tmp
+	jdk.debug = release
+	jdk.serialFilter = maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000
+	line.separator = 
+
+	logging.configuration = file:C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration/logging.properties
+	module.path = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\modules
+	native.encoding = Cp1252
+	org.jboss.boot.log.file = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log\server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	program.name = standalone.bat
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Java\jdk-17\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\jboss-modules.jar -mp C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\modules org.jboss.as.standalone -Djboss.home.dir=C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1252
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	user.country = US
+	user.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\bin
+	user.home = C:\Users\pc
+	user.language = en
+	user.name = pc
+	user.script = 
+	user.timezone = Africa/Casablanca
+	user.variant = 
+2025-06-01 14:20:29,909 DEBUG [org.jboss.as.config] (MSC service thread 1-3) VM Arguments: -Dprogram.name=standalone.bat -Xms64M -Xmx512M -Djava.net.preferIPv4Stack=true -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Djdk.serialFilter=maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000 --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldaps=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED -Dorg.jboss.boot.log.file=C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log\server.log -Dlogging.configuration=file:C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration/logging.properties 
+2025-06-01 14:20:58,938 INFO  [org.jboss.modules] (main) JBoss Modules version 2.1.6.Final
+2025-06-01 14:21:00,791 INFO  [org.jboss.msc] (main) JBoss MSC version 1.5.5.Final
+2025-06-01 14:21:00,808 INFO  [org.jboss.threads] (main) JBoss Threads version 2.4.0.Final
+2025-06-01 14:21:01,105 INFO  [org.jboss.as] (MSC service thread 1-3) WFLYSRV0049: WildFly 36.0.0.Final (WildFly Core 28.0.0.Final) starting
+2025-06-01 14:21:01,107 DEBUG [org.jboss.as.config] (MSC service thread 1-3) Configured system properties:
+	file.encoding = Cp1252
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\jboss-modules.jar
+	java.class.version = 61.0
+	java.home = C:\Program Files\Java\jdk-17
+	java.io.tmpdir = C:\Users\pc\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-17\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-24\bin;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Users\pc\AppData\Local\Programs\Python\Python313\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\nodejs\;C:\Program Files\nodejs;C:\Users\pc\Downloads\apache-maven-3.9.9\bin;C:\Program Files\Terraform;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\Kubernetes\Minikube;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Users\pc\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\pc\AppData\Local\Programs\Python\Python313\;C:\Users\pc\AppData\Local\Microsoft\WindowsApps;C:\Users\pc\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.5\bin;;C:\Users\pc\AppData\Roaming\npm;C:\Users\pc\AppData\Roaming\Composer\vendor\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\Users\pc\AppData\Local\Microsoft\WinGet\Packages\Kubernetes.kubectl_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Program Files\Kubernetes\Minikube\;;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = Java(TM) SE Runtime Environment
+	java.runtime.version = 17.0.12+8-LTS-286
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 17
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Oracle Corporation
+	java.vendor.url = https://java.oracle.com/
+	java.vendor.url.bug = https://bugreport.java.com/bugreport/
+	java.version = 17.0.12
+	java.version.date = 2024-07-16
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = Java HotSpot(TM) 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 17
+	java.vm.vendor = Oracle Corporation
+	java.vm.version = 17.0.12+8-LTS-286
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final
+	jboss.host.name = desktop-7tf76c6
+	jboss.modules.system.pkgs = org.jboss.byteman
+	jboss.node.name = desktop-7tf76c6
+	jboss.qualified.host.name = desktop-7tf76c6
+	jboss.server.base.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone
+	jboss.server.config.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration
+	jboss.server.data.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\data
+	jboss.server.log.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log
+	jboss.server.name = desktop-7tf76c6
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\tmp
+	jdk.debug = release
+	jdk.serialFilter = maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000
+	line.separator = 
+
+	logging.configuration = file:C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration/logging.properties
+	module.path = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\modules
+	native.encoding = Cp1252
+	org.jboss.boot.log.file = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log\server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	program.name = standalone.bat
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Java\jdk-17\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\jboss-modules.jar -mp C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\modules org.jboss.as.standalone -Djboss.home.dir=C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1252
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	user.country = US
+	user.dir = C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\bin
+	user.home = C:\Users\pc
+	user.language = en
+	user.name = pc
+	user.script = 
+	user.timezone = Africa/Casablanca
+	user.variant = 
+2025-06-01 14:21:01,109 DEBUG [org.jboss.as.config] (MSC service thread 1-3) VM Arguments: -Dprogram.name=standalone.bat -Xms64M -Xmx512M -Djava.net.preferIPv4Stack=true -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Djdk.serialFilter=maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000 --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldaps=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED -Dorg.jboss.boot.log.file=C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\log\server.log -Dlogging.configuration=file:C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration/logging.properties 
+2025-06-01 14:21:03,778 INFO  [org.wildfly.security] (Controller Boot Thread) ELY00001: WildFly Elytron version 2.6.2.Final
+2025-06-01 14:21:05,682 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0039: Creating http management service using socket-binding (management-http)
+2025-06-01 14:21:05,748 INFO  [org.xnio] (MSC service thread 1-4) XNIO version 3.8.16.Final
+2025-06-01 14:21:05,763 INFO  [org.xnio.nio] (MSC service thread 1-4) XNIO NIO Implementation Version 3.8.16.Final
+2025-06-01 14:21:06,024 INFO  [org.wildfly.extension.elytron.oidc._private] (ServerService Thread Pool -- 53) WFLYOIDC0001: Activating WildFly Elytron OIDC Subsystem
+2025-06-01 14:21:06,031 INFO  [org.wildfly.extension.health] (ServerService Thread Pool -- 54) WFLYHEALTH0001: Activating Base Health Subsystem
+2025-06-01 14:21:06,034 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 55) WFLYCLINF0001: Activating Infinispan subsystem.
+2025-06-01 14:21:06,051 INFO  [org.wildfly.extension.io] (ServerService Thread Pool -- 56) WFLYIO001: Worker 'default' has auto-configured to 8 IO threads with 64 max task threads based on your 4 available processors
+2025-06-01 14:21:06,090 INFO  [org.wildfly.extension.microprofile.jwt.smallrye] (ServerService Thread Pool -- 66) WFLYJWT0001: Activating MicroProfile JWT Subsystem
+2025-06-01 14:21:06,094 INFO  [org.wildfly.extension.microprofile.config.smallrye] (ServerService Thread Pool -- 65) WFLYCONF0001: Activating MicroProfile Config Subsystem
+2025-06-01 14:21:06,096 INFO  [org.jboss.as.jsf] (ServerService Thread Pool -- 62) WFLYJSF0007: Activated the following Jakarta Server Faces Implementations: [main]
+2025-06-01 14:21:06,110 WARN  [org.jboss.as.txn] (ServerService Thread Pool -- 74) WFLYTX0013: The node-identifier attribute on the /subsystem=transactions is set to the default value. This is a danger for environments running multiple servers. Please make sure the attribute value is unique.
+2025-06-01 14:21:06,150 INFO  [org.wildfly.extension.metrics] (ServerService Thread Pool -- 64) WFLYMETRICS0001: Activating Base Metrics Subsystem
+2025-06-01 14:21:06,257 INFO  [org.jboss.as.naming] (ServerService Thread Pool -- 67) WFLYNAM0001: Activating Naming Subsystem
+2025-06-01 14:21:06,277 INFO  [org.jboss.as.jaxrs] (ServerService Thread Pool -- 57) WFLYRS0016: RESTEasy version 6.2.12.Final
+2025-06-01 14:21:06,302 INFO  [org.jboss.as.webservices] (ServerService Thread Pool -- 76) WFLYWS0002: Activating WebServices Extension
+2025-06-01 14:21:06,423 INFO  [org.jboss.as.connector] (MSC service thread 1-2) WFLYJCA0009: Starting Jakarta Connectors Subsystem (WildFly/IronJacamar 3.0.13.Final)
+2025-06-01 14:21:06,475 INFO  [org.jboss.remoting] (MSC service thread 1-7) JBoss Remoting version 5.0.31.Final
+2025-06-01 14:21:06,666 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 44) WFLYJCA0004: Deploying JDBC-compliant driver class org.h2.Driver (version 2.2)
+2025-06-01 14:21:07,127 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-8) WFLYJCA0018: Started Driver service with driver-name = h2
+2025-06-01 14:21:07,130 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 44) WFLYJCA0005: Deploying non-JDBC-compliant driver class com.mysql.cj.jdbc.Driver (version 9.3)
+2025-06-01 14:21:07,131 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-7) WFLYELY00023: KeyStore file 'C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration\application.keystore' does not exist. Used blank.
+2025-06-01 14:21:07,163 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0003: Undertow 2.3.18.Final starting
+2025-06-01 14:21:07,165 INFO  [org.jboss.as.naming] (MSC service thread 1-8) WFLYNAM0003: Starting Naming Service
+2025-06-01 14:21:07,192 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-4) WFLYJCA0018: Started Driver service with driver-name = mysql
+2025-06-01 14:21:07,251 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-3) WFLYELY01084: KeyStore C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\configuration\application.keystore not found, it will be auto-generated on first use with a self-signed certificate for host localhost
+2025-06-01 14:21:07,445 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 75) WFLYUT0014: Creating file handler for path 'C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final/welcome-content' with options [directory-listing: 'false', follow-symlink: 'false', case-sensitive: 'true', safe-symlink-paths: '[]']
+2025-06-01 14:21:07,729 INFO  [org.jboss.as.ejb3] (MSC service thread 1-7) WFLYEJB0481: Strict pool slsb-strict-max-pool is using a max instance size of 64 (per class), which is derived from thread worker pool sizing.
+2025-06-01 14:21:07,729 INFO  [org.jboss.as.ejb3] (MSC service thread 1-8) WFLYEJB0482: Strict pool mdb-strict-max-pool is using a max instance size of 16 (per class), which is derived from the number of CPUs on this host.
+2025-06-01 14:21:07,756 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) WFLYUT0012: Started server default-server.
+2025-06-01 14:21:07,764 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-8) Queuing requests.
+2025-06-01 14:21:07,779 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-8) WFLYUT0018: Host default-host starting
+2025-06-01 14:21:08,551 INFO  [org.jboss.as.server.deployment.scanner] (MSC service thread 1-3) WFLYDS0013: Started FileSystemDeploymentService for directory C:\Users\pc\Downloads\ProjetSDR\ProjetSDR\wildfly-36.0.0.Final\standalone\deployments
+2025-06-01 14:21:08,557 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-4) WFLYSRV0027: Starting deployment of "Delivery-MS.war" (runtime-name: "Delivery-MS.war")
+2025-06-01 14:21:09,361 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-7) WFLYMAIL0001: Bound mail session [java:jboss/mail/Default]
+2025-06-01 14:21:09,472 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-6) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8080
+2025-06-01 14:21:09,486 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-5) WFLYUT0006: Undertow HTTPS listener https listening on 127.0.0.1:8443
+2025-06-01 14:21:11,059 INFO  [org.jboss.as.ejb3] (MSC service thread 1-8) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2025-06-01 14:21:11,566 INFO  [org.jboss.ws.common.management] (MSC service thread 1-5) JBWS022052: Starting JBossWS 7.3.1.Final (Apache CXF 4.0.6) 
+2025-06-01 14:21:11,603 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-4) WFLYJCA0001: Bound data source [java:/MySqldms_db]
+2025-06-01 14:21:11,603 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-7) WFLYJCA0001: Bound data source [java:jboss/datasources/ExampleDS]
+2025-06-01 14:21:37,738 INFO  [org.jboss.as.jpa] (MSC service thread 1-5) WFLYJPA0002: Read persistence.xml for default
+2025-06-01 14:21:38,378 INFO  [org.jipijapa] (MSC service thread 1-1) JIPIORMV6020260: Second level cache enabled for Delivery-MS.war#default
+2025-06-01 14:21:38,985 INFO  [org.jboss.weld.deployer] (MSC service thread 1-5) WFLYWELD0003: Processing weld deployment Delivery-MS.war
+2025-06-01 14:21:39,770 INFO  [org.hibernate.validator.internal.util.Version] (MSC service thread 1-5) HV000001: Hibernate Validator 8.0.2.Final
+2025-06-01 14:21:40,154 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'ColisService' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/ColisService!com.project.deliveryms.services.ColisService
+	java:app/Delivery-MS/ColisService!com.project.deliveryms.services.ColisService
+	java:module/ColisService!com.project.deliveryms.services.ColisService
+	java:global/Delivery-MS/ColisService
+	java:app/Delivery-MS/ColisService
+	java:module/ColisService
+
+2025-06-01 14:21:40,155 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'AdresseService' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/AdresseService!com.project.deliveryms.services.AdresseService
+	java:app/Delivery-MS/AdresseService!com.project.deliveryms.services.AdresseService
+	java:module/AdresseService!com.project.deliveryms.services.AdresseService
+	java:global/Delivery-MS/AdresseService
+	java:app/Delivery-MS/AdresseService
+	java:module/AdresseService
+
+2025-06-01 14:21:40,156 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'ColisRepository' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:app/Delivery-MS/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:module/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:global/Delivery-MS/ColisRepository
+	java:app/Delivery-MS/ColisRepository
+	java:module/ColisRepository
+
+2025-06-01 14:21:40,157 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-5) WFLYEJB0473: JNDI bindings for session bean named 'UtilisateurRepository' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:app/Delivery-MS/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:module/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:global/Delivery-MS/UtilisateurRepository
+	java:app/Delivery-MS/UtilisateurRepository
+	java:module/UtilisateurRepository
+
+2025-06-01 14:21:40,207 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 79) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2025-06-01 14:21:41,643 INFO  [org.jipijapa] (MSC service thread 1-6) JIPIORMV6020260: Second level cache enabled for Delivery-MS.war#default
+2025-06-01 14:21:41,906 WARN  [org.jboss.as.jaxrs] (MSC service thread 1-6) WFLYRS0018: Explicit usage of Jackson annotation in a Jakarta RESTful Web Services deployment; the system will disable Jakarta JSON Binding processing for the current deployment. Consider setting the 'resteasy.preferJacksonOverJsonB' property to 'false' to restore Jakarta JSON Binding.
+2025-06-01 14:21:41,921 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-6) WFLYJCA0005: Deploying non-JDBC-compliant driver class com.mysql.cj.jdbc.Driver (version 9.2)
+2025-06-01 14:21:42,002 INFO  [org.jboss.weld.Version] (MSC service thread 1-6) WELD-000900: 5.1.5 (Final)
+2025-06-01 14:21:42,006 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 79) Started hibernate cache container
+2025-06-01 14:21:42,022 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 79) WFLYJPA0010: Starting Persistence Unit (phase 1 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:21:42,105 INFO  [org.hibernate.jpa.internal.util.LogHelper] (ServerService Thread Pool -- 79) HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-06-01 14:21:42,490 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-2) WFLYJCA0018: Started Driver service with driver-name = Delivery-MS.war_com.mysql.cj.jdbc.Driver_9_2
+2025-06-01 14:21:42,803 INFO  [org.hibernate.Version] (ServerService Thread Pool -- 79) HHH000412: Hibernate ORM core version 6.6.7.Final
+2025-06-01 14:21:43,658 WARN  [org.hibernate.dialect.Dialect] (ServerService Thread Pool -- 79) HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-06-01 14:21:43,669 WARN  [org.hibernate.orm.deprecation] (ServerService Thread Pool -- 79) HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-06-01 14:21:43,715 INFO  [org.hibernate.orm.connections.pooling] (ServerService Thread Pool -- 79) HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.jboss.as.connector.subsystems.datasources.WildFlyDataSource@298a8553']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-06-01 14:21:43,736 INFO  [org.hibernate.cache.internal.RegionFactoryInitiator] (ServerService Thread Pool -- 79) HHH000025: Second-level cache region factory [org.infinispan.hibernate.cache.v62.InfinispanRegionFactory]
+2025-06-01 14:21:44,027 INFO  [org.hibernate.envers.boot.internal.EnversServiceImpl] (ServerService Thread Pool -- 79) Envers integration enabled? : true
+2025-06-01 14:21:45,112 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 79) WFLYJPA0010: Starting Persistence Unit (phase 2 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:21:50,454 INFO  [jakarta.enterprise.resource.webcontainer.faces.config] (ServerService Thread Pool -- 83) Initializing Mojarra 4.0.11 for context '/Delivery-MS'
+2025-06-01 14:21:53,272 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 83) WFLYUT0021: Registered web context: '/Delivery-MS' for server 'default-server'
+2025-06-01 14:21:53,544 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0010: Deployed "Delivery-MS.war" (runtime-name : "Delivery-MS.war")
+2025-06-01 14:21:54,160 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-3) WFLYJCA0019: Stopped Driver service with driver-name = Delivery-MS.war_com.mysql.cj.jdbc.Driver_9_2
+2025-06-01 14:21:54,162 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 3) WFLYUT0022: Unregistered web context: '/Delivery-MS' from server 'default-server'
+2025-06-01 14:21:54,186 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 13) WFLYJPA0011: Stopping Persistence Unit (phase 2 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:21:54,194 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 13) WFLYJPA0011: Stopping Persistence Unit (phase 1 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:21:54,215 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 13) Stopped hibernate cache container
+2025-06-01 14:21:54,897 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-6) WFLYSRV0028: Stopped deployment Delivery-MS.war (runtime-name: Delivery-MS.war) in 743ms
+2025-06-01 14:21:55,131 INFO  [org.jboss.as.server] (management-handler-thread - 1) WFLYSRV0009: Undeployed "Delivery-MS.war" (runtime-name: "Delivery-MS.war")
+2025-06-01 14:21:55,178 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0212: Resuming server
+2025-06-01 14:21:55,309 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0060: Http management interface listening on http://127.0.0.1:9990/management
+2025-06-01 14:21:55,310 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0051: Admin console listening on http://127.0.0.1:9990
+2025-06-01 14:21:55,313 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0025: WildFly 36.0.0.Final (WildFly Core 28.0.0.Final) started in 58126ms - Started 341 of 549 services (324 services are lazy, passive or on-demand) - Server configuration file in use: standalone.xml - Minimum feature stability level: community
+2025-06-01 14:21:55,744 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-5) WFLYSRV0027: Starting deployment of "Delivery-MS.war" (runtime-name: "Delivery-MS.war")
+2025-06-01 14:22:09,028 INFO  [org.jboss.as.jpa] (MSC service thread 1-7) WFLYJPA0002: Read persistence.xml for default
+2025-06-01 14:22:09,300 INFO  [org.jipijapa] (MSC service thread 1-4) JIPIORMV6020260: Second level cache enabled for Delivery-MS.war#default
+2025-06-01 14:22:09,335 INFO  [org.jboss.weld.deployer] (MSC service thread 1-4) WFLYWELD0003: Processing weld deployment Delivery-MS.war
+2025-06-01 14:22:09,351 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 26) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2025-06-01 14:22:09,456 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 26) Started hibernate cache container
+2025-06-01 14:22:09,472 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 26) WFLYJPA0010: Starting Persistence Unit (phase 1 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:22:09,472 INFO  [org.hibernate.jpa.internal.util.LogHelper] (ServerService Thread Pool -- 26) HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-06-01 14:22:09,695 WARN  [org.hibernate.dialect.Dialect] (ServerService Thread Pool -- 26) HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2025-06-01 14:22:09,695 WARN  [org.hibernate.orm.deprecation] (ServerService Thread Pool -- 26) HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-06-01 14:22:09,700 INFO  [org.hibernate.orm.connections.pooling] (ServerService Thread Pool -- 26) HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.jboss.as.connector.subsystems.datasources.WildFlyDataSource@298a8553']
+	Database driver: undefined/unknown
+	Database version: 5.5.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-06-01 14:22:09,704 INFO  [org.hibernate.cache.internal.RegionFactoryInitiator] (ServerService Thread Pool -- 26) HHH000025: Second-level cache region factory [org.infinispan.hibernate.cache.v62.InfinispanRegionFactory]
+2025-06-01 14:22:09,713 INFO  [org.hibernate.envers.boot.internal.EnversServiceImpl] (ServerService Thread Pool -- 26) Envers integration enabled? : true
+2025-06-01 14:22:09,737 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-4) WFLYEJB0473: JNDI bindings for session bean named 'ColisService' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/ColisService!com.project.deliveryms.services.ColisService
+	java:app/Delivery-MS/ColisService!com.project.deliveryms.services.ColisService
+	java:module/ColisService!com.project.deliveryms.services.ColisService
+	java:global/Delivery-MS/ColisService
+	java:app/Delivery-MS/ColisService
+	java:module/ColisService
+
+2025-06-01 14:22:09,753 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-4) WFLYEJB0473: JNDI bindings for session bean named 'AdresseService' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/AdresseService!com.project.deliveryms.services.AdresseService
+	java:app/Delivery-MS/AdresseService!com.project.deliveryms.services.AdresseService
+	java:module/AdresseService!com.project.deliveryms.services.AdresseService
+	java:global/Delivery-MS/AdresseService
+	java:app/Delivery-MS/AdresseService
+	java:module/AdresseService
+
+2025-06-01 14:22:09,754 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-4) WFLYEJB0473: JNDI bindings for session bean named 'ColisRepository' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:app/Delivery-MS/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:module/ColisRepository!com.project.deliveryms.repositories.ColisRepository
+	java:global/Delivery-MS/ColisRepository
+	java:app/Delivery-MS/ColisRepository
+	java:module/ColisRepository
+
+2025-06-01 14:22:09,754 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-4) WFLYEJB0473: JNDI bindings for session bean named 'UtilisateurRepository' in deployment unit 'deployment "Delivery-MS.war"' are as follows:
+
+	java:global/Delivery-MS/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:app/Delivery-MS/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:module/UtilisateurRepository!com.project.deliveryms.repositories.UtilisateurRepository
+	java:global/Delivery-MS/UtilisateurRepository
+	java:app/Delivery-MS/UtilisateurRepository
+	java:module/UtilisateurRepository
+
+2025-06-01 14:22:10,507 INFO  [org.jipijapa] (MSC service thread 1-5) JIPIORMV6020260: Second level cache enabled for Delivery-MS.war#default
+2025-06-01 14:22:10,621 WARN  [org.jboss.as.jaxrs] (MSC service thread 1-5) WFLYRS0018: Explicit usage of Jackson annotation in a Jakarta RESTful Web Services deployment; the system will disable Jakarta JSON Binding processing for the current deployment. Consider setting the 'resteasy.preferJacksonOverJsonB' property to 'false' to restore Jakarta JSON Binding.
+2025-06-01 14:22:10,650 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-5) WFLYJCA0005: Deploying non-JDBC-compliant driver class com.mysql.cj.jdbc.Driver (version 9.2)
+2025-06-01 14:22:10,791 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-1) WFLYJCA0018: Started Driver service with driver-name = Delivery-MS.war_com.mysql.cj.jdbc.Driver_9_2
+2025-06-01 14:22:10,853 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 26) WFLYJPA0010: Starting Persistence Unit (phase 2 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 14:22:12,446 INFO  [jakarta.enterprise.resource.webcontainer.faces.config] (ServerService Thread Pool -- 38) Initializing Mojarra 4.0.11 for context '/Delivery-MS'
+2025-06-01 14:22:13,514 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 38) WFLYUT0021: Registered web context: '/Delivery-MS' for server 'default-server'
+2025-06-01 14:22:13,685 INFO  [org.jboss.as.server] (management-handler-thread - 2) WFLYSRV0010: Deployed "Delivery-MS.war" (runtime-name : "Delivery-MS.war")
+2025-06-01 14:22:22,738 INFO  [stdout] (default task-1) Résultat authentification: Utilisateur non trouvé
+2025-06-01 14:22:22,738 INFO  [stdout] (default task-1) Message ajouté: Utilisateur non trouvé
+2025-06-01 14:22:29,552 INFO  [stdout] (default task-1) Résultat authentification: Connexion réussie
+2025-06-01 14:22:29,570 INFO  [stdout] (default task-1) Utilisateur récupéré : doudou doudou
+2025-06-01 14:22:29,954 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case details-commande not resolved for component j_idt57 in viewId /pages/dashboard.xhtml
+2025-06-01 14:22:43,471 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-colis-en-attente not resolved for component j_idt12 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,471 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-colis-en-transit not resolved for component j_idt15 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,471 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-colis-livres not resolved for component j_idt18 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,471 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-livreurs not resolved for component j_idt21 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,485 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-livreurs-disponibles not resolved for component j_idt24 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,488 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-livreurs-en-mission not resolved for component j_idt27 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,491 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-rapports not resolved for component j_idt33 in viewId /admin/admin-clients.xhtml
+2025-06-01 14:22:43,493 WARNING [jakarta.enterprise.resource.webcontainer.faces.renderkit] (default task-1) JSF1090: Navigation case admin-parametres not resolved for component j_idt36 in viewId /admin/admin-clients.xhtml
+2025-06-01 15:45:33,383 INFO  [org.jboss.as.server] (management-handler-thread - 3) WFLYSRV0272: Suspending server
+2025-06-01 15:45:33,433 INFO  [org.jboss.as.ejb3] (management-handler-thread - 3) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2025-06-01 15:45:33,473 INFO  [org.jboss.as.server] (Management Triggered Shutdown) WFLYSRV0241: Shutting down in response to management operation 'shutdown'
+2025-06-01 15:45:33,562 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-1) WFLYJCA0019: Stopped Driver service with driver-name = Delivery-MS.war_com.mysql.cj.jdbc.Driver_9_2
+2025-06-01 15:45:33,573 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 32) WFLYUT0022: Unregistered web context: '/Delivery-MS' from server 'default-server'
+2025-06-01 15:45:33,641 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-7) WFLYMAIL0002: Unbound mail session [java:jboss/mail/Default]
+2025-06-01 15:45:33,823 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0019: Host default-host stopping
+2025-06-01 15:45:33,937 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-5) WFLYJCA0010: Unbound data source [java:jboss/datasources/ExampleDS]
+2025-06-01 15:45:33,931 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 98) WFLYJPA0011: Stopping Persistence Unit (phase 2 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 15:45:33,948 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-6) WFLYJCA0019: Stopped Driver service with driver-name = h2
+2025-06-01 15:45:33,954 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 98) WFLYJPA0011: Stopping Persistence Unit (phase 1 of 2) Service 'Delivery-MS.war#default'
+2025-06-01 15:45:33,955 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-8) WFLYJCA0010: Unbound data source [java:/MySqldms_db]
+2025-06-01 15:45:33,969 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-5) WFLYJCA0019: Stopped Driver service with driver-name = mysql
+2025-06-01 15:45:33,986 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-1) WFLYUT0008: Undertow HTTP listener default suspending
+2025-06-01 15:45:33,987 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-1) WFLYUT0007: Undertow HTTP listener default stopped, was bound to 127.0.0.1:8080
+2025-06-01 15:45:33,988 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0008: Undertow HTTPS listener https suspending
+2025-06-01 15:45:33,990 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0007: Undertow HTTPS listener https stopped, was bound to 127.0.0.1:8443
+2025-06-01 15:45:33,994 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0004: Undertow 2.3.18.Final stopping
+2025-06-01 15:45:34,018 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 98) Stopped hibernate cache container
+2025-06-01 15:45:35,024 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-8) WFLYSRV0028: Stopped deployment Delivery-MS.war (runtime-name: Delivery-MS.war) in 1428ms
+2025-06-01 15:45:35,036 INFO  [org.jboss.as] (MSC service thread 1-1) WFLYSRV0050: WildFly 36.0.0.Final (WildFly Core 28.0.0.Final) stopped in 1441ms

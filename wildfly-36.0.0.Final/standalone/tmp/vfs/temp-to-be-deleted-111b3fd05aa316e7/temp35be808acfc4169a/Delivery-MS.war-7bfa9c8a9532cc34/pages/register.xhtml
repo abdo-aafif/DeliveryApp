@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://java.sun.com/jsf/core">
+<h:head>
+    <title>Inscription</title>
+    <link href="Style.css" rel="stylesheet" />
+</h:head>
+
+<h:body>
+    <div class="card">
+        <h1 class="text-center">Inscription</h1>
+        <p class="text-center">Créer un nouveau compte</p>
+        <span style="color: red;">  <h:messages id="messages" globalOnly="true" styleClass="message" /></span>
+        <h:form>
+
+            <!-- Nom -->
+            <h:panelGroup>
+                <label class="form-label" for="nom">Nom</label>
+                <h:inputText id="nom" value="#{registerBean.utilisateur.nom}"
+                             required="true"
+                             requiredMessage="Le nom est obligatoire."
+                             styleClass="form-control">
+                </h:inputText>
+                <h:message for="nom" style="color:red"/>
+            </h:panelGroup>
+
+            <!-- Prénom -->
+            <h:panelGroup>
+                <label class="form-label" for="prenom">Prénom</label>
+                <h:inputText id="prenom" value="#{registerBean.utilisateur.prenom}"
+                             required="true"
+                             requiredMessage="Le prénom est obligatoire."
+                             styleClass="form-control">
+                </h:inputText>
+                <h:message for="prenom" style="color:red"/>
+            </h:panelGroup>
+
+            <!-- Email -->
+            <h:panelGroup>
+                <label class="form-label" for="email">Email</label>
+                <h:inputText id="email" value="#{registerBean.utilisateur.email}"
+                             required="true"
+                             requiredMessage="L'email est obligatoire."
+                             styleClass="form-control">
+                </h:inputText>
+                <h:message for="email" style="color:red"/>
+            </h:panelGroup>
+
+            <!-- Mot de passe -->
+            <h:panelGroup>
+                <label class="form-label" for="motDePasse">Mot de passe</label>
+                <h:inputSecret id="motDePasse" value="#{registerBean.utilisateur.motDePasse}"
+                               required="true"
+                               requiredMessage="Le mot de passe est obligatoire."
+                               styleClass="form-control">
+                </h:inputSecret>
+                <h:message for="motDePasse" style="color:red"/>
+            </h:panelGroup>
+
+            <!-- Rôle -->
+            <h:panelGroup>
+                <label class="form-label" for="role">Rôle</label><br/>
+                <h:selectOneRadio id="role" value="#{registerBean.utilisateur.role}"
+                                  required="true"
+                                  requiredMessage="Le rôle est obligatoire."
+                                  layout="lineDirection">
+                    <f:selectItems value="#{registerBean.roles}" />
+                </h:selectOneRadio>
+                <h:message for="role" style="color:red"/>
+            </h:panelGroup>
+
+            <!-- Bouton inscription -->
+            <h:commandButton value="S'inscrire" action="#{registerBean.register}"
+                             styleClass="btn" />
+
+        </h:form>
+
+        <!-- Messages globaux
+        <h:messages globalOnly="true" style="color:red; text-align:center;"/>-->
+        <p class="text-center text-muted mt-4">
+            Already have an account yet?
+            <h:link value="Sign in" outcome="login.xhtml" styleClass="text-decoration-none" />
+        </p>
+    </div>
+</h:body>
+</html>

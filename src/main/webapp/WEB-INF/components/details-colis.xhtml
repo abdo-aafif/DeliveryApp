@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://java.sun.com/jsf/core"
+      xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+<h:body>
+    <!-- Modal overlay pour les détails -->
+    <div id="details-modal-overlay" class="modal-overlay">
+        <div class="bg-white rounded-xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto" onclick="event.stopPropagation();">
+
+            <h:form id="detailsModal">
+                <!-- En-tête du modal -->
+                <div class="sticky top-0 bg-white border-b border-gray-200 px-6 py-4 flex justify-between items-center z-10">
+                    <div>
+                        <h2 class="text-xl font-semibold text-gray-800">Détails du Colis</h2>
+                        <p class="text-sm text-gray-500 mt-1">
+                            Référence: <span class="font-mono font-medium">
+                                <h:outputText value="#{colisBean.colisAModifier.numeroSuivi}" />
+                            </span>
+                        </p>
+                    </div>
+                    <button type="button" onclick="document.getElementById('details-modal-overlay').classList.remove('show');"
+                            class="text-gray-400 hover:text-gray-600 transition">
+                        <i class="ri-close-line text-2xl"></i>
+                    </button>
+                </div>
+
+                <!-- Contenu du modal -->
+                <div class="p-6 space-y-6">
+
+                    <!-- Statut Badge -->
+                    <div class="flex items-center justify-between bg-gray-50 rounded-lg p-4">
+                        <div>
+                            <p class="text-sm text-gray-600 mb-1">Statut actuel</p>
+                            <h:panelGroup rendered="#{colisBean.colisAModifier != null and colisBean.colisAModifier.status != null}">
+                                <h:panelGroup rendered="#{colisBean.colisAModifier.status.toString() eq 'LIVRE'}">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-emerald-100 text-emerald-800">
+                                        <i class="ri-checkbox-circle-line mr-2"></i> Livré
+                                    </span>
+                                </h:panelGroup>
+                                <h:panelGroup rendered="#{colisBean.colisAModifier.status.toString() eq 'EN_TRANSIT'}">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-amber-100 text-amber-800">
+                                        <i class="ri-truck-line mr-2"></i> En transit
+                                    </span>
+                                </h:panelGroup>
+                                <h:panelGroup rendered="#{colisBean.colisAModifier.status.toString() eq 'EN_ATTENTE'}">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800">
+                                        <i class="ri-time-line mr-2"></i> En attente
+                                    </span>
+                                </h:panelGroup>
+                                <h:panelGroup rendered="#{colisBean.colisAModifier.status.toString() eq 'RETOURNE'}">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-orange-100 text-orange-800">
+                                        <i class="ri-arrow-go-back-line mr-2"></i> Retourné
+                                    </span>
+                                </h:panelGroup>
+                                <h:panelGroup rendered="#{colisBean.colisAModifier.status.toString() eq 'ANNULE'}">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-red-100 text-red-800">
+                                        <i class="ri-close-circle-line mr-2"></i> Annulé
+                                    </span>
+                                </h:panelGroup>
+                            </h:panelGroup>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-sm text-gray-600">Date de création</p>
+                            <p class="text-sm font-medium text-gray-800">
+                                <h:outputText value="#{colisBean.formatDate(colisBean.colisAModifier.dateEnvoi)}" />
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Informations du client -->
+                    <div class="border border-gray-200 rounded-lg p-4">
+                        <div class="flex items-center mb-3">
+                            <i class="ri-user-line text-blue-600 text-xl mr-2"></i>
+                            <h3 class="text-lg font-semibold text-gray-800">Informations Client</h3>
+                        </div>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier != null and colisBean.colisAModifier.utilisateur != null}">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Nom complet</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.utilisateur.nom} #{colisBean.colisAModifier.utilisateur.prenom}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Email</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.utilisateur.email}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Téléphone</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.utilisateur.telephone}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Adresse</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.utilisateur.adresse}" />
+                                    </p>
+                                </div>
+                            </div>
+                        </h:panelGroup>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier == null or colisBean.colisAModifier.utilisateur == null}">
+                            <p class="text-sm text-gray-500">Informations client non disponibles</p>
+                        </h:panelGroup>
+                    </div>
+
+                    <!-- Informations du destinataire -->
+                    <div class="border border-gray-200 rounded-lg p-4">
+                        <div class="flex items-center mb-3">
+                            <i class="ri-map-pin-line text-green-600 text-xl mr-2"></i>
+                            <h3 class="text-lg font-semibold text-gray-800">Adresse Destinataire</h3>
+                        </div>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier != null and colisBean.colisAModifier.adresseDestinataire != null}">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Rue</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.adresseDestinataire.rue}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Ville</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.adresseDestinataire.ville}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Code postal</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.adresseDestinataire.codePostal}" />
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Pays</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.adresseDestinataire.pays}" />
+                                    </p>
+                                </div>
+                            </div>
+                        </h:panelGroup>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier == null or colisBean.colisAModifier.adresseDestinataire == null}">
+                            <p class="text-sm text-gray-500">Adresse non disponible</p>
+                        </h:panelGroup>
+                    </div>
+
+                    <!-- Détails du colis -->
+                    <div class="border border-gray-200 rounded-lg p-4">
+                        <div class="flex items-center mb-3">
+                            <i class="ri-box-3-line text-purple-600 text-xl mr-2"></i>
+                            <h3 class="text-lg font-semibold text-gray-800">Détails du Colis</h3>
+                        </div>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier != null}">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Poids (kg)</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.poids}">
+                                            <f:convertNumber pattern="#0.00" />
+                                        </h:outputText>
+                                    </p>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 mb-1">Numéro de suivi</p>
+                                    <p class="text-sm font-medium text-gray-800 font-mono">
+                                        <h:outputText value="#{colisBean.colisAModifier.numeroSuivi}" />
+                                    </p>
+                                </div>
+                                <div class="col-span-2">
+                                    <p class="text-xs text-gray-500 mb-1">Description</p>
+                                    <p class="text-sm font-medium text-gray-800">
+                                        <h:outputText value="#{colisBean.colisAModifier.description}" />
+                                    </p>
+                                </div>
+                            </div>
+                        </h:panelGroup>
+
+                        <h:panelGroup rendered="#{colisBean.colisAModifier == null}">
+                            <p class="text-sm text-gray-500">Détails non disponibles</p>
+                        </h:panelGroup>
+                    </div>
+
+                </div>
+
+                <!-- Pied du modal -->
+                <div class="sticky bottom-0 bg-gray-50 border-t border-gray-200 px-6 py-4 flex justify-end space-x-3">
+                    <button type="button"
+                            onclick="document.getElementById('details-modal-overlay').classList.remove('show');"
+                            class="px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        Fermer
+                    </button>
+
+                </div>
+            </h:form>
+
+        </div>
+    </div>
+
+    <!-- Script pour fermer le modal en cliquant sur l'overlay -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const detailsOverlay = document.getElementById('details-modal-overlay');
+            if (detailsOverlay) {
+                console.log('Modal détails initialisé');
+                detailsOverlay.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        console.log('Fermeture via overlay');
+                        this.classList.remove('show');
+                    }
+                });
+            } else {
+                console.error('Modal détails non trouvé !');
+            }
+        });
+    </script>
+
+</h:body>
+</html>
